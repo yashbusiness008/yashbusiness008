@@ -5,7 +5,5 @@
 ### Languages
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?names=java,kotlin,js,ts,php,html,css,xml,json,yaml,postgresql,mysql,bash,c&includeNames=true)](https://github.com/yashbusiness008)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=yashbusiness008&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=yashbusiness008&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=yashbusiness008&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=iiAhmedYT&data=followers,repositories,stars,commits)](https://github.com/iiAhmedYT)
+ 
