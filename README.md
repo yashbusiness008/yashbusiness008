@@ -5,5 +5,5 @@
 ### Languages
 [![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/skills?names=java,kotlin,js,ts,php,html,css,xml,json,yaml,postgresql,mysql,bash,c&includeNames=true)](https://github.com/yashbusiness008)
 
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=iiAhmedYT&data=followers,repositories,stars,commits)](https://github.com/iiAhmedYT)
+[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=yashbusiness008&data=followers,repositories,stars,commits)](https://github.com/yashbusiness008)
  
